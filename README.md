@@ -72,10 +72,8 @@ With these steps, you'll have the necessary environment set up to run the Spring
 
 ## Author 👤
 
-- GitHub: [@LuisSalas94](https://github.com/LuisSalas94)
-- LinkedIn: [Fernando Salas](https://www.linkedin.com/in/luisfernandosalasgave/)
-- Medium: [Fernando Salas](https://medium.com/@luisfernandosalasg)
-- Portfolio: [Link](https://fernando-salas-portfolio.netlify.app/)
+- GitHub: https://github.com/afnanasifofficialemail-hub
+- LinkedIn: [Muhammad Afnan](https://www.linkedin.com/in/muhammad-afnan-62991033b/)
 
 ## Contributing 🤝
 
